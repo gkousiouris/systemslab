@@ -26,7 +26,7 @@ N = N * N
 clear all
 
 % t
-disp("Confidence intervals on 10 values without outlier")
+disp("Confidence intervals on 10 values with outlier")
 load sampls_matlab
 t = 2.228;
 xshort = sampls(1:11);
