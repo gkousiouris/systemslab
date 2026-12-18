@@ -1,0 +1,124 @@
+# Created by Octave 4.0.3, Thu Jan 13 03:01:46 2022 GMT <unknown@DESKTOP-M1RCD1F>
+# name: beta
+# type: matrix
+# rows: 2
+# columns: 1
+ 128.3612903225807
+ 1.695161290322576
+
+
+# name: betaNR
+# type: matrix
+# rows: 2
+# columns: 1
+ 128.3612903225807
+ 1.695161290322576
+
+
+# name: betaOW
+# type: matrix
+# rows: 2
+# columns: 1
+ 2.117741935483735
+ 118.8459677419355
+
+
+# name: r
+# type: matrix
+# rows: 6
+# columns: 1
+ -2.056451612903317
+ -2.837096774193611
+ 12.68709677419349
+ -5.788709677419376
+ -5.264516129032245
+ 3.259677419354858
+
+
+# name: rNR
+# type: matrix
+# rows: 6
+# columns: 1
+ -2.056451612903317
+ -2.837096774193611
+ 12.68709677419349
+ -5.788709677419376
+ -5.264516129032245
+ 3.259677419354858
+
+
+# name: rOW
+# type: matrix
+# rows: 6
+# columns: 1
+ 2.036290322580783
+ 3.652419354838798
+ -4.577419354838639
+ -12.80725806451596
+ 14.96290322580671
+ -3.266935483870384
+
+
+# name: sigma
+# type: scalar
+61.27258064516117
+
+
+# name: sigmaNR
+# type: scalar
+61.27258064516117
+
+
+# name: sigmaOW
+# type: scalar
+109.2566532258065
+
+
+# name: x
+# type: matrix
+# rows: 6
+# columns: 2
+ 1 1
+ 1 5
+ 1 10
+ 1 15
+ 1 20
+ 1 25
+
+
+# name: y
+# type: matrix
+# rows: 6
+# columns: 1
+ 128
+ 134
+ 158
+ 148
+ 157
+ 174
+
+
+# name: yNR
+# type: matrix
+# rows: 6
+# columns: 1
+ 128
+ 134
+ 158
+ 148
+ 157
+ 174
+
+
+# name: yOW
+# type: matrix
+# rows: 6
+# columns: 1
+ 123
+ 600
+ 1186
+ 1772
+ 2394
+ 2970
+
+
